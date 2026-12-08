@@ -1,0 +1,10 @@
+# Personal install wrapper (machine-specific paths)
+local.sh
+
+# Built packages for KDE Store uploads
+*.plasmoid
+
+# Editor and backup files
+*~
+*.swp
+.vscode/

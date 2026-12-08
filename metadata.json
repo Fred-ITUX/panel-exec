@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Id": "com.github.fred-itux.panel-exec",
+    "Name": "Panel Exec",
+    "Description": "Shows the output of a command in the panel, refreshed on an interval",
+    "Icon": "utilities-terminal",
+    "Authors": [{ "Name": "Fred-ITUX" }],
+    "Category": "System Information",
+    "Website": "https://github.com/Fred-ITUX/panel-exec",
+    "License": "MIT",
+    "Version": "1.0"
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
